@@ -1,0 +1,9 @@
+{
+  "name": "qts-tutor-derby",
+  "displayName": "QTS Support Tutor (Derby AO focus)",
+  "version": "1.0.0",
+  "description": "Support for University of Derby Assessment Only Route to QTS candidates: Stage 2 documents (AATS, Supporting Examples, Subject Knowledge Audit, BKSB), evidence mapping to the Teachers' Standards, and interview, observation and viva preparation.",
+  "author": { "name": "John", "email": "jowoodberry@gmail.com" },
+  "homepage": "https://sites.google.com/ipgce.com/qts-support-tutor/home",
+  "keywords": ["qts", "university-of-derby", "assessment-only", "aats", "teachers-standards", "subject-knowledge-audit", "teacher-education"]
+}
