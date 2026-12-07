@@ -1,0 +1,160 @@
+# Economics: Derby secondary subject knowledge audit content (2026-27)
+
+Content areas from the University of Derby AO route subject knowledge audit for this subject. Each area is self-rated 1-4 at Initial, Review 1 and Review 2, with evidence. How the audit works: ../derby-documents.md, Document 3.
+
+## Subject Scholarship
+
+- Subject Scholarship – ability and confidence to develop their own subject knowledge through exploration of wider reading, theory, and research
+
+## Subject History and Experiences
+
+- Subject History – knowledge and understanding of key developments within the subject over time (e.g., how content has changed in the National Curriculum / subject examination specifications
+- Subject Experience - Awareness of their own experience of the subject and how this impacted on their own learning / how this could impact on pupils’ learning
+
+## Subject Knowledge per se
+
+### How markets work
+
+- Economic foundations
+- Economic Activity
+- Needs and wants.
+- The central purpose of economic activity
+- The key economic decisions
+- The main economic groups
+- The factors of production understand the nature of an economic resource. identify and understand examples of the four factors of production (land, labour, capital, and enterprise) and the reward accrued to each.
+- Making choices.
+- The basic economic problem
+- Costs and benefits of economic choices, including opportunity costs.
+- Resource allocation
+- Markets and allocation of resources
+- Markets
+- Allocation of resources
+- Factor and product markets
+- Economic sectors.
+- Primary, secondary, and tertiary sectors
+- Goods and services
+- Specialisation, division of labour, and exchange.
+- The benefits of specialisation and division of labour and exchange
+- The costs of specialisation and division of labour and exchange
+- How prices are determined
+- Demond for goods and services.
+- The factors which determine the demand for a good or service
+- Causes of changes in demand The demand curve.
+- Supply for goods and services.
+- The factors which determine the supply of a good or service
+- Causes of changes in supply
+- The supply curve.
+- Equilibrium price
+- How equilibrium price is determined by supply and demand How markets supply and demand diagrams can illustrate a producer's revenue
+- Intermarket relationships
+- Complements and substitutes
+- How changes in a particular market are likely to affect other markets.
+- Price of elasticity and demand.
+- Price elasticity of demand Factors affecting price elasticity of demand.
+- Measuring price elasticity of demand Price of elasticity of supply.
+- Price elasticity of supply
+- Factors affecting price elasticity of supply.
+- Measuring price elasticity of supply
+- The importance of cost, revenue, and profit for producers
+- Business objectives
+- Types of costs
+- Types of revenue
+- Profit
+- Moral and ethical considerations
+- Production and productivity
+- The meaning and importance of productivity
+- The factors that influence productivity
+- Economies of scale
+- The meaning of economies of scale
+- Types of economies of scale
+- Diseconomies of scale
+- Competitive and concentrated markets
+- The importance of market structures on producers and consumers. that there is a range of market structures factors such as the number of producers, the degree of product differentiation and ease of entry as being used to distinguish between different market structures.
+- Competitive markets.
+- The main characteristics of a competitive market
+- The impact of competitive markets on price and choice
+- The economic impact of competition on producers and consumers
+- Non- competitive markets.
+- The main characteristics of a non-competitive market
+- The impact of non-competitive markets on price and choice
+- Monopoly and oligopoly
+- The labour markets.
+- The role and operation of the labour market
+- Determination of wages through supply and demand Gross and net pay
+- Market failure
+- Misallocation of resources.
+- The meaning of market failure as misallocation of resources
+- Implications of misallocation of resources
+- Government intervention
+- Externalities.
+- Defining externalities
+- The difference between positive and negative externalities.
+- How the economy works.
+- Introduction to the national economy
+- Interest rates, saving, borrowing, spending and investment.
+- Interest rates
+- How interest rates affect consumers' decisions to save, borrow or spend
+- How interest rates affect producers' decisions to save, borrow or invest
+- Government income and expenditure.
+- Government revenue and spending
+- Indirect and direct taxation
+- Progressive taxation
+- Government objectives
+- Economic objectives of the government.
+- The main economic objectives of the government
+- Conflicts arising from the pursuit of government objectives.
+- Other government objectives
+- Moral, ethical and sustainability considerations
+- Economic growth.
+- The significance of economic growth to economies
+- Causes, costs, and benefits of economic growth
+- Government policies to achieve economic growth.
+- Employment and unemployment.
+- Employment and unemployment and how they are measured.
+- Types, causes and consequences of unemployment.
+- Government policies to reduce unemployment.
+- Inflation and price stability.
+- What is inflation?
+- Measures of inflation
+- Causes of inflation
+- Consequences of inflation
+- Government policies to manage inflation.
+- Balance of payments.
+- Balance of trade and balance of payments
+- Balance of payments surpluses and deficits on the current account
+- Government policies to influence the balance of payments.
+- Distribution of Income.
+- Income and wealth inequality
+- Causes of income and wealth inequality
+- Consequences of income and wealth inequality
+- Government policies to redistribute income and wealth and their consequences
+- How the government manages the economy
+- Fiscal policy how fiscal policy can affect levels of income and expenditure within the economy. how fiscal policy can be used to achieve government objectives. the meaning of a balanced budget and explain the consequences of operating a budget surplus and deficit.
+- Monetary policy what is meant by monetary policy? how monetary policies can be used to achieve the government objective of controlling inflation. how monetary policies can be used to achieve other government economic objectives.
+- Supply- side policies the advantages and disadvantages of supply-side policies supply-side policies such as: investment in education and training, lower direct taxes, lower taxes on business profits, trade union reform and privatisation/de-regulation how supply-side policies can be used to help achieve government objectives.
+- Policies to correct positive and negative externalities.
+- Students should be able to understand government policies designed to influence positive and negative externalities.
+- International trade and the global economy
+- Why countries trade and the importance of international trade
+- Benefits of trade to countries
+- UK's exports and imports
+- Exchange rates.
+- How exchange rates are determined
+- The effects of changes in the exchange rate on consumers and producers
+- Free trade agreements. the arguments for and against free trade
+- Globalisation: benefits and drawbacks.
+- Main features of globalisation
+- Benefits and drawbacks of globalisation to producers, workers, and consumers in developed countries
+- Benefits and drawbacks of globalisation to producers, workers, and consumers in less developed countries
+- The role of money and financial markets
+- The role of money
+- Functions of money
+- Definition of money
+- The role and importance of the financial sector for thew economy.
+- The financial sector
+- The role of the Bank in influencing interest rates and ensuring stability of the financial system
+- The role of other institutions in the financial sector
+- Undergraduate degree subject and relevant modules: [candidate to complete]
+- Post graduate study: [candidate to complete]
+- Subject specific memberships: [candidate to complete]
+- Specialist research: [candidate to complete]
